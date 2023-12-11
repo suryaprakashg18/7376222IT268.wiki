@@ -55,6 +55,9 @@ Command node server
 
 output:
 
+![image](https://github.com/suryaprakashg18/7376222IT268/assets/153477837/d91b22bc-ec4c-4431-a56c-71bfc7de417d)
+
+
 
 
 Creating modals , controllers , routes , config folder , files and wrote the code for executing and game output is generated
